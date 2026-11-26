@@ -1,19 +1,43 @@
-# Isaac Teng's Personal Site
+# Isaac Teng’s personal site
 
-I am the founder of [IREducation Ltd.](https://ireducation.org), a Hong Kong-based ed-tech firm, and also an MSci Mathematics and Physics student at [University College London (UCL)](https://ucl.ac.uk). I am the lead programmer for our products, with my main expertise lying in PHP development and backend server management, including deployment and maintenance of web applications.
+[IsaacTeng.com](https://isaacteng.com) · [Curriculum vitae (PDF)](isaac-teng-cv.pdf)
 
-Alongside this we have developed a suite of AI applications with core integration within our products - for this we have received support through the Google for Startups programme. Ultimately, our goal is to harness AI not just to bridge existing educational gaps, but to actively shape the future of learning through innovation, accessibility, and academic excellence.
+I study Mathematics and Physics at UCL and founded IREducation Ltd., a Hong Kong company that develops textbooks and learning software. I write the books and lead development of IRMaths and TeacherSearch.
 
-I am also the author of *Advanced Statistics for Edexcel A-Level: A Comprehensive Guide to Core, Further and STEP Statistics*, a complete textbook for Edexcel A-Level Statistics (9ST0) now used at more than ten schools. We are currently preparing a seven-title *Further Mathematics for CCEA A-Level* series covering the full Pure Mathematics course and every optional pathway. Two volumes, *Statistics* and *Discrete & Decision Mathematics*, are scheduled for early December 2026, with the remaining five following in 2027.
+## Books
 
-In addition to my entrepreneurial experiences, I am an [HKEJ Monthly](https://monthly.hkej.com) columnist on Hong Kong's economy and markets; a column on Hong Kong's role in the WTO and APEC was licensed by the Civil Service College for staff development. I have also taken up external consultancy work for private schools and university applicants.
+*Advanced Statistics for Edexcel A-Level* covers the full standalone Edexcel A-Level Statistics specification (9ST0), with supplementary material for A-Level Mathematics, Further Mathematics, and STEP.
 
-For more information or corrections on my website, please contact me at [isaacteng@ireducation.org](mailto:isaacteng@ireducation.org). I look forward to hearing from you. 
+My seven-volume *Further Mathematics for CCEA A-Level* series covers the full Pure Mathematics course and every optional pathway. IREducation Inc. publishes the books. Find editions, evaluation copies, and release updates in the [IREducation textbook catalogue](https://ireducation.org/#textbooks).
 
-Curriculum Vitae : [isaac-teng-cv.pdf](isaac-teng-cv.pdf)
+## Writing
 
-Visit my page here : [IsaacTeng.com](https://isaacteng.com)
+I write about Hong Kong’s economy and markets for *HKEJ Monthly* and contribute op-eds to *The Standard*. The Civil Service College licensed my column on Hong Kong’s role in the WTO and APEC for staff development. I publish English technical notes for selected columns on [Substack](https://substack.isaacteng.com).
 
-Mathematics subsite : [maths.isaacteng.com](https://maths.isaacteng.com)
+## Projects
 
-Substack blog : [substack.isaacteng.com](https://substack.isaacteng.com)
+- [IRMaths](https://irmaths.ireducation.org/) provides lessons, practice, and assessments for Edexcel A-Level Mathematics. Its built-in [IR-Tutor](https://irmaths.ireducation.org/chatbot/) explains concepts, gives hints, and checks students’ working.
+- [TeacherSearch](https://teachersearch.uk/) lets teachers use one profile to apply to schools and helps schools find candidates.
+- The [Other Projects page](website-demos.html) brings together product demos and client websites, and links to my [mathematics blog archive](https://maths.isaacteng.com/).
+
+Get in touch at [isaacteng@ireducation.org](mailto:isaacteng@ireducation.org).
+
+## Repository and local preview
+
+This is a static GitHub Pages site with no build step.
+
+| File | Purpose |
+| --- | --- |
+| [`index.html`](index.html) | Homepage with the books, commentary, and IREducation sections |
+| [`website-demos.html`](website-demos.html) | Other Projects page |
+| [`assets/styles.css`](assets/styles.css) | Shared stylesheet |
+| [`isaac-teng-cv.pdf`](isaac-teng-cv.pdf) | Public CV linked from the homepage |
+| [`CNAME`](CNAME) | Custom domain configuration |
+
+Start the preview server from the repository root.
+
+```sh
+python3 -m http.server --bind 127.0.0.1 8000
+```
+
+Use the direct links to [the homepage](http://127.0.0.1:8000/) and [Other Projects](http://127.0.0.1:8000/website-demos.html) when previewing locally. Navigation between the pages uses extensionless URLs that Python’s server returns as 404s.
