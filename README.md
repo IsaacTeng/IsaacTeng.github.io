@@ -2,17 +2,19 @@
 
 [IsaacTeng.com](https://isaacteng.com) · [Curriculum vitae (PDF)](isaac-teng-cv.pdf)
 
-I study Mathematics and Physics at UCL and founded IREducation Ltd., a Hong Kong company that develops textbooks and learning software. I write the books and lead development of IRMaths and TeacherSearch.
+I study Mathematics and Physics at UCL. Alongside my studies, I write textbooks and lead development of IRMaths and TeacherSearch at IREducation Ltd., the Hong Kong education company I founded.
 
 ## Books
 
+My A-Level textbooks are published by IREducation Inc., whose [textbook catalogue](https://ireducation.org/#textbooks) lists editions, evaluation copies, and release updates.
+
 *Advanced Statistics for Edexcel A-Level* covers the full standalone Edexcel A-Level Statistics specification (9ST0), with supplementary material for A-Level Mathematics, Further Mathematics, and STEP.
 
-My seven-volume *Further Mathematics for CCEA A-Level* series covers the full Pure Mathematics course and every optional pathway. IREducation Inc. publishes the books. Find editions, evaluation copies, and release updates in the [IREducation textbook catalogue](https://ireducation.org/#textbooks).
+My seven-volume *Further Mathematics for CCEA A-Level* series covers the full Pure Mathematics course and every optional pathway. The first two volumes, *Statistics* and *Discrete & Decision Mathematics*, have been published, and the remaining five follow in 2027.
 
 ## Writing
 
-I write about Hong Kong’s economy and markets for *HKEJ Monthly* and contribute op-eds to *The Standard*. The Civil Service College licensed my column on Hong Kong’s role in the WTO and APEC for staff development. I publish English technical notes for selected columns on [Substack](https://substack.isaacteng.com).
+I write about Hong Kong’s economy and markets for *HKEJ Monthly* and previously contributed op-eds to *The Standard*. The Civil Service College licensed my column on Hong Kong’s role in the WTO and APEC for staff development. I publish English technical notes for selected columns on [Substack](https://substack.isaacteng.com).
 
 ## Projects
 
