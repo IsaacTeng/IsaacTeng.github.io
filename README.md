@@ -1,6 +1,6 @@
 # Isaac Teng’s personal site
 
-[IsaacTeng.com](https://isaacteng.com) · [Curriculum vitae (PDF)](isaac-teng-cv.pdf)
+[IsaacTeng.com](https://isaacteng.com) · [Curriculum vitae (PDF)](https://isaacteng.com/assets/cv/isaac-teng-cv.pdf)
 
 I study Mathematics and Physics at UCL. Alongside my studies, I write textbooks and lead development of IRMaths and TeacherSearch at IREducation Ltd., the Hong Kong education company I founded.
 
@@ -33,7 +33,7 @@ This is a static GitHub Pages site with no build step.
 | [`index.html`](index.html) | Homepage with the books, commentary, and IREducation sections |
 | [`website-demos.html`](website-demos.html) | Other Projects page |
 | [`assets/styles.css`](assets/styles.css) | Shared stylesheet |
-| [`isaac-teng-cv.pdf`](isaac-teng-cv.pdf) | Public CV linked from the homepage |
+| [`assets/cv/isaac-teng-cv.pdf`](https://isaacteng.com/assets/cv/isaac-teng-cv.pdf) | Public CV linked from the homepage |
 | [`CNAME`](CNAME) | Custom domain configuration |
 
 Start the preview server from the repository root.
